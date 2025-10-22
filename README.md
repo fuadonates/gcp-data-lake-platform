@@ -576,7 +576,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Fuad Oñate**
+**Fuad O.**
 - GitHub: [@fuadonates](https://github.com/fuadonates)
 - LinkedIn: [linkedin.com/in/fuad-os](https://linkedin.com/in/fuad-os/)
 - Role: Senior Data Engineer & Data Analyst
